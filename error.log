@@ -1,0 +1,11 @@
+[2026-06-15T17:08:27.365Z] Uncaught Exception: listen EADDRINUSE: address already in use :::5000
+Stack: Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:2008:16)
+    at listenInCluster (node:net:2065:12)
+    at Server.listen (node:net:2170:7)
+    at app.listen (C:\Users\Samsung\.gemini\antigravity\scratch\document-signature-app\backend\node_modules\express\lib\application.js:635:24)
+    at file:///C:/Users/Samsung/.gemini/antigravity/scratch/document-signature-app/backend/server.js:579:5
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at async node:internal/modules/esm/loader:633:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
